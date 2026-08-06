@@ -1,14 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-coral: #ff6f61;
-  --color-coral-dark: #e8544a;
-  --color-coral-light: #ffe4e0;
-  --color-mint: #38c6bb;
-  --color-mint-dark: #2aa89e;
-  --color-mint-light: #d7f5f2;
-  --color-ink: #2b2b33;
-  --color-ink-soft: #6b6b76;
+  /* Single accent, Apple "Action Blue" */
+  --color-primary: #0066cc;
+  --color-primary-focus: #0071e3;
+  --color-primary-dim: #eaf2fc;
+  --color-primary-on-dark: #2997ff;
+
+  /* Ink / text */
+  --color-ink: #1d1d1f;
+  --color-ink-soft: #6e6e73;
+  --color-ink-faint: #98989d;
+
+  /* Surfaces */
+  --color-canvas: #ffffff;
+  --color-parchment: #f5f5f7;
+  --color-tile: #1d1d1f;
+  --color-hairline: #e3e3e6;
+  --color-chip: rgba(120, 120, 128, 0.16);
 
   --font-sans: "Pretendard Variable", "Pretendard", "Noto Sans KR", "Noto Sans", -apple-system,
     BlinkMacSystemFont, system-ui, sans-serif;
@@ -22,7 +31,7 @@ body,
 
 body {
   margin: 0;
-  background: #fafafa;
+  background: var(--color-parchment);
   color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -47,6 +56,6 @@ button {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #e2e2e2;
+  background: var(--color-hairline);
   border-radius: 999px;
 }

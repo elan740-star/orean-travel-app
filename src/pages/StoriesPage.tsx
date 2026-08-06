@@ -38,15 +38,15 @@ export default function StoriesPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <h1 className="text-xl font-extrabold text-ink">Câu chuyện</h1>
+      <h1 className="text-[22px] font-semibold tracking-[-0.02em] text-ink">Câu chuyện</h1>
 
-      <div className="flex items-center gap-2 rounded-full border border-gray-200 bg-white px-3.5 py-2.5 shadow-sm">
-        <Search size={18} className="text-ink-soft" />
+      <div className="flex items-center gap-2 rounded-full border border-[var(--color-hairline)] bg-white px-3.5 py-2.5">
+        <Search size={17} strokeWidth={1.8} className="text-ink-soft" />
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Tìm theo từ khóa, ví dụ: taxi, khách sạn..."
-          className="flex-1 bg-transparent text-sm outline-none placeholder:text-gray-400"
+          className="flex-1 bg-transparent text-[14px] outline-none placeholder:text-ink-faint"
         />
       </div>
 
@@ -57,18 +57,18 @@ export default function StoriesPage() {
       </div>
 
       {query.trim() && filtered.length === 0 && (
-        <div className="rounded-2xl border border-dashed border-mint bg-mint-light p-4 text-center">
-          <p className="text-sm text-ink">
+        <div className="rounded-[18px] border border-[var(--color-hairline)] bg-parchment p-4 text-center">
+          <p className="text-[14px] text-ink">
             Chưa có câu chuyện sẵn cho "{query.trim()}". Để AI viết một câu chuyện mới nhé?
           </p>
-          {error && <p className="mt-2 text-xs text-coral-dark">{error}</p>}
+          {error && <p className="mt-2 text-[12px] text-ink-soft">{error}</p>}
           <button
             type="button"
             onClick={handleGenerate}
             disabled={loading}
-            className="mt-3 inline-flex items-center gap-2 rounded-full bg-mint px-4 py-2 text-sm font-bold text-white active:scale-95 disabled:opacity-60"
+            className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-[14px] font-medium text-white active:scale-95 disabled:opacity-60"
           >
-            {loading ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}
+            {loading ? <Loader2 size={15} className="animate-spin" /> : <Sparkles size={15} />}
             {loading ? 'Đang tạo truyện...' : 'Tạo bằng AI'}
           </button>
         </div>

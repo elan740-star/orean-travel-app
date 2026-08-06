@@ -15,7 +15,7 @@ export default defineConfig({
         name: 'Học Tiếng Hàn Du Lịch',
         short_name: 'HànDuLịch',
         description: 'Học các câu tiếng Hàn thực tế cho chuyến du lịch Hàn Quốc',
-        theme_color: '#FF6F61',
+        theme_color: '#0066CC',
         background_color: '#FFFFFF',
         display: 'standalone',
         start_url: '/',

@@ -12,7 +12,7 @@ const TABS = [
 
 export default function BottomNav() {
   return (
-    <nav className="safe-bottom fixed inset-x-0 bottom-0 z-20 border-t border-gray-100 bg-white">
+    <nav className="safe-bottom fixed inset-x-0 bottom-0 z-20 border-t border-[var(--color-hairline)] bg-white/85 backdrop-blur-xl backdrop-saturate-150">
       <ul className="mx-auto flex max-w-md items-stretch justify-between px-1">
         {TABS.map(({ to, label, icon: Icon, end }) => (
           <li key={to} className="flex-1">
@@ -20,12 +20,12 @@ export default function BottomNav() {
               to={to}
               end={end}
               className={({ isActive }) =>
-                `flex min-h-[56px] flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-medium leading-none transition-colors ${
-                  isActive ? 'text-coral' : 'text-ink-soft'
+                `flex min-h-[54px] flex-col items-center justify-center gap-1 py-2 text-[10px] font-normal leading-none transition-colors ${
+                  isActive ? 'text-primary' : 'text-ink-faint'
                 }`
               }
             >
-              <Icon size={20} strokeWidth={2.2} />
+              <Icon size={21} strokeWidth={2} />
               <span>{label}</span>
             </NavLink>
           </li>

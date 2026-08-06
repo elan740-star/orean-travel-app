@@ -21,15 +21,15 @@ export default function VocabularyPage() {
   return (
     <div className="flex flex-col gap-4">
       <div className="flex items-center justify-between">
-        <h1 className="text-xl font-extrabold text-ink">Sổ từ vựng</h1>
+        <h1 className="text-[22px] font-semibold tracking-[-0.02em] text-ink">Sổ từ vựng</h1>
         <button
           type="button"
           onClick={() => setFavoritesOnly((v) => !v)}
-          className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold ${
-            favoritesOnly ? 'bg-coral text-white' : 'bg-gray-100 text-ink-soft'
+          className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[12px] font-medium ${
+            favoritesOnly ? 'bg-primary text-white' : 'bg-[var(--color-chip)] text-ink-soft'
           }`}
         >
-          <Heart size={14} fill={favoritesOnly ? 'currentColor' : 'none'} />
+          <Heart size={13} fill={favoritesOnly ? 'currentColor' : 'none'} strokeWidth={1.8} />
           Yêu thích
         </button>
       </div>
@@ -38,8 +38,8 @@ export default function VocabularyPage() {
         <button
           type="button"
           onClick={() => setActiveCategory('all')}
-          className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold ${
-            activeCategory === 'all' ? 'bg-mint text-white' : 'bg-gray-100 text-ink-soft'
+          className={`shrink-0 rounded-full px-3.5 py-1.5 text-[12px] font-medium ${
+            activeCategory === 'all' ? 'bg-primary text-white' : 'bg-[var(--color-chip)] text-ink-soft'
           }`}
         >
           Tất cả
@@ -49,8 +49,8 @@ export default function VocabularyPage() {
             key={c}
             type="button"
             onClick={() => setActiveCategory(c)}
-            className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold ${
-              activeCategory === c ? 'bg-mint text-white' : 'bg-gray-100 text-ink-soft'
+            className={`shrink-0 rounded-full px-3.5 py-1.5 text-[12px] font-medium ${
+              activeCategory === c ? 'bg-primary text-white' : 'bg-[var(--color-chip)] text-ink-soft'
             }`}
           >
             {CATEGORY_LABEL_VI[c]}
@@ -60,7 +60,7 @@ export default function VocabularyPage() {
 
       <div className="flex flex-col gap-2.5">
         {words.length === 0 && (
-          <p className="mt-6 text-center text-sm text-ink-soft">Chưa có từ nào ở đây.</p>
+          <p className="mt-6 text-center text-[14px] text-ink-soft">Chưa có từ nào ở đây.</p>
         )}
         {words.map((w) => (
           <WordCard key={w.id} word={w} />

@@ -18,8 +18,8 @@ export default function StoryDetailPage() {
   if (!story) {
     return (
       <div className="flex flex-col items-center gap-3 pt-10 text-center">
-        <p className="text-sm text-ink-soft">Không tìm thấy câu chuyện này.</p>
-        <Link to="/cau-chuyen" className="text-sm font-bold text-coral">
+        <p className="text-[14px] text-ink-soft">Không tìm thấy câu chuyện này.</p>
+        <Link to="/cau-chuyen" className="text-[14px] font-semibold text-primary">
           Quay lại danh sách
         </Link>
       </div>
@@ -34,18 +34,20 @@ export default function StoryDetailPage() {
         <Link
           to="/cau-chuyen"
           aria-label="Quay lại"
-          className="flex h-9 w-9 items-center justify-center rounded-full bg-gray-100 text-ink"
+          className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--color-chip)] text-ink"
         >
-          <ChevronLeft size={20} />
+          <ChevronLeft size={19} strokeWidth={2} />
         </Link>
-        <h1 className="text-lg font-extrabold text-ink">{story.title ?? story.keyword}</h1>
+        <h1 className="text-[18px] font-semibold tracking-[-0.01em] text-ink">
+          {story.title ?? story.keyword}
+        </h1>
       </div>
 
-      <div className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm">
-        <p className="whitespace-pre-line text-base leading-relaxed text-ink">{story.korean}</p>
+      <div className="rounded-[18px] border border-[var(--color-hairline)] bg-white p-4">
+        <p className="whitespace-pre-line text-[17px] leading-relaxed text-ink">{story.korean}</p>
 
         {showTranslation && (
-          <p className="mt-3 whitespace-pre-line rounded-xl bg-mint-light p-3 text-sm leading-relaxed text-ink">
+          <p className="mt-3 whitespace-pre-line rounded-[11px] bg-parchment p-3 text-[14px] leading-relaxed text-ink">
             {story.vietnamese}
           </p>
         )}
@@ -54,27 +56,27 @@ export default function StoryDetailPage() {
           <button
             type="button"
             onClick={() => speakKorean(story.korean, 0.95)}
-            className="flex h-11 items-center gap-1.5 rounded-full bg-mint-light px-4 text-sm font-bold text-mint-dark active:scale-95"
+            className="flex h-11 items-center gap-1.5 rounded-full bg-[var(--color-chip)] px-4 text-[14px] font-medium text-ink active:scale-95"
           >
-            <Volume2 size={18} />
+            <Volume2 size={17} strokeWidth={1.8} />
             Nghe toàn bộ
           </button>
           <button
             type="button"
             onClick={() => setShowTranslation((v) => !v)}
-            className="flex h-11 items-center gap-1.5 rounded-full bg-gray-100 px-4 text-sm font-bold text-ink-soft active:scale-95"
+            className="flex h-11 items-center gap-1.5 rounded-full bg-[var(--color-chip)] px-4 text-[14px] font-medium text-ink active:scale-95"
           >
-            <Languages size={18} />
+            <Languages size={17} strokeWidth={1.8} />
             {showTranslation ? 'Ẩn bản dịch' : 'Xem bản dịch'}
           </button>
           <button
             type="button"
             onClick={() => readStory(story.id)}
-            className={`flex h-11 flex-1 items-center justify-center gap-1.5 rounded-full text-sm font-bold active:scale-95 ${
-              done ? 'bg-coral text-white' : 'bg-gray-100 text-ink-soft'
+            className={`flex h-11 flex-1 items-center justify-center gap-1.5 rounded-full text-[14px] font-medium active:scale-95 ${
+              done ? 'bg-primary text-white' : 'border border-primary text-primary'
             }`}
           >
-            <Check size={18} />
+            <Check size={17} strokeWidth={2} />
             {done ? 'Đã đọc xong' : 'Đánh dấu đã đọc'}
           </button>
         </div>

@@ -4,7 +4,7 @@ import BottomNav from './BottomNav'
 
 export default function Layout() {
   return (
-    <div className="mx-auto flex min-h-screen max-w-md flex-col bg-[#fafafa]">
+    <div className="mx-auto flex min-h-screen max-w-md flex-col bg-parchment">
       <TopBar />
       <main className="flex-1 px-4 pb-24 pt-4">
         <Outlet />

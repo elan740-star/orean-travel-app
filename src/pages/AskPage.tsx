@@ -29,8 +29,8 @@ export default function AskPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <h1 className="text-xl font-extrabold text-ink">Hỏi đáp</h1>
-      <p className="text-sm text-ink-soft">
+      <h1 className="text-[22px] font-semibold tracking-[-0.02em] text-ink">Hỏi đáp</h1>
+      <p className="text-[14px] text-ink-soft">
         Nhập câu hỏi bằng tiếng Việt, ứng dụng sẽ đưa ra câu tiếng Hàn tương ứng.
       </p>
 
@@ -39,43 +39,48 @@ export default function AskPage() {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder="Ví dụ: Làm sao để hỏi giá tiền?"
-          className="h-12 flex-1 rounded-full border border-gray-200 bg-white px-4 text-sm outline-none shadow-sm placeholder:text-gray-400 focus:border-coral"
+          className="h-12 flex-1 rounded-full border border-[var(--color-hairline)] bg-white px-4 text-[14px] outline-none placeholder:text-ink-faint focus:border-primary"
         />
         <button
           type="submit"
           disabled={loading || !input.trim()}
           aria-label="Gửi câu hỏi"
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-coral text-white active:scale-95 disabled:opacity-50"
+          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-white active:scale-95 disabled:opacity-40"
         >
-          {loading ? <Loader2 size={20} className="animate-spin" /> : <Send size={20} />}
+          {loading ? <Loader2 size={19} className="animate-spin" /> : <Send size={19} strokeWidth={1.8} />}
         </button>
       </form>
 
-      {error && <p className="text-sm text-coral-dark">{error}</p>}
+      {error && <p className="text-[13px] text-ink-soft">{error}</p>}
 
       {history.length === 0 && !loading && (
         <div className="mt-8 flex flex-col items-center gap-2 text-center text-ink-soft">
-          <MessageCircleQuestion size={36} className="text-mint" />
-          <p className="text-sm">Hãy thử hỏi điều bạn thắc mắc khi đi du lịch nhé!</p>
+          <MessageCircleQuestion size={34} strokeWidth={1.6} className="text-primary" />
+          <p className="text-[14px]">Hãy thử hỏi điều bạn thắc mắc khi đi du lịch nhé!</p>
         </div>
       )}
 
       <div className="flex flex-col gap-3">
         {history.map((entry, i) => (
-          <div key={`${entry.question}-${i}`} className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm">
-            <p className="text-xs font-semibold text-mint-dark">{entry.question}</p>
-            <p className="mt-1.5 text-lg font-bold text-ink">{entry.korean}</p>
+          <div
+            key={`${entry.question}-${i}`}
+            className="rounded-[18px] border border-[var(--color-hairline)] bg-white p-4"
+          >
+            <p className="text-[12px] font-semibold text-primary">{entry.question}</p>
+            <p className="mt-1.5 text-[18px] font-semibold tracking-[-0.01em] text-ink">
+              {entry.korean}
+            </p>
             {entry.romanization && (
-              <p className="mt-0.5 text-sm text-ink-soft">{entry.romanization}</p>
+              <p className="mt-0.5 text-[13px] text-ink-soft">{entry.romanization}</p>
             )}
-            <p className="mt-1.5 text-sm text-ink">{entry.vietnamese}</p>
+            <p className="mt-1.5 text-[14px] text-ink">{entry.vietnamese}</p>
             <button
               type="button"
               onClick={() => speakKorean(entry.korean)}
               aria-label="Phát âm"
-              className="mt-3 flex h-10 w-10 items-center justify-center rounded-full bg-mint-light text-mint-dark active:scale-95"
+              className="mt-3 flex h-10 w-10 items-center justify-center rounded-full bg-[var(--color-chip)] text-ink active:scale-95"
             >
-              <Volume2 size={18} />
+              <Volume2 size={17} strokeWidth={1.8} />
             </button>
           </div>
         ))}

@@ -20,11 +20,13 @@ export default function CategoryDetailPage() {
         <Link
           to="/hoc"
           aria-label="Quay lại"
-          className="flex h-9 w-9 items-center justify-center rounded-full bg-gray-100 text-ink"
+          className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--color-chip)] text-ink"
         >
-          <ChevronLeft size={20} />
+          <ChevronLeft size={19} strokeWidth={2} />
         </Link>
-        <h1 className="text-lg font-extrabold text-ink">{CATEGORY_LABEL_VI[decoded]}</h1>
+        <h1 className="text-[18px] font-semibold tracking-[-0.01em] text-ink">
+          {CATEGORY_LABEL_VI[decoded]}
+        </h1>
       </div>
 
       <div className="flex flex-col gap-3">
