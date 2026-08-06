@@ -1,0 +1,137 @@
+{
+  "sentences": [
+    { "id": "airport_checkin_01", "category": "공항/입국", "situation": "체크인", "korean": "여권과 항공권 보여 주세요.", "vietnamese": "Xin cho tôi xem hộ chiếu và vé máy bay.", "romanization": "yeogwongwa hanggonggwon boyeo juseyo" },
+    { "id": "airport_checkin_02", "category": "공항/입국", "situation": "체크인", "korean": "창가 자리로 주세요.", "vietnamese": "Cho tôi ghế cạnh cửa sổ.", "romanization": "changga jariro juseyo" },
+    { "id": "airport_checkin_03", "category": "공항/입국", "situation": "체크인", "korean": "짐을 부치고 싶어요.", "vietnamese": "Tôi muốn ký gửi hành lý.", "romanization": "jimeul buchigo sipeoyo" },
+    { "id": "airport_checkin_04", "category": "공항/입국", "situation": "체크인", "korean": "탑승구가 어디예요?", "vietnamese": "Cổng lên máy bay ở đâu ạ?", "romanization": "tapseungguga eodiyeyo" },
+
+    { "id": "airport_immigration_01", "category": "공항/입국", "situation": "입국심사", "korean": "관광하러 왔어요.", "vietnamese": "Tôi đến đây để du lịch.", "romanization": "gwangwanghareo wasseoyo" },
+    { "id": "airport_immigration_02", "category": "공항/입국", "situation": "입국심사", "korean": "일주일 동안 머물 거예요.", "vietnamese": "Tôi sẽ ở đây một tuần.", "romanization": "iljuil dongan meomul geoyeyo" },
+    { "id": "airport_immigration_03", "category": "공항/입국", "situation": "입국심사", "korean": "호텔 예약 확인서 있어요.", "vietnamese": "Tôi có xác nhận đặt phòng khách sạn.", "romanization": "hotel yeyak hwaginseo isseoyo" },
+    { "id": "airport_immigration_04", "category": "공항/입국", "situation": "입국심사", "korean": "네, 왕복 항공권 있어요.", "vietnamese": "Vâng, tôi có vé máy bay khứ hồi.", "romanization": "ne, wangbok hanggonggwon isseoyo" },
+
+    { "id": "airport_baggage_01", "category": "공항/입국", "situation": "수하물 찾기", "korean": "제 짐이 안 나왔어요.", "vietnamese": "Hành lý của tôi chưa ra.", "romanization": "je jimi an nawasseoyo" },
+    { "id": "airport_baggage_02", "category": "공항/입국", "situation": "수하물 찾기", "korean": "수하물 찾는 곳이 어디예요?", "vietnamese": "Nơi nhận hành lý ở đâu ạ?", "romanization": "suhamul channeun gosi eodiyeyo" },
+    { "id": "airport_baggage_03", "category": "공항/입국", "situation": "수하물 찾기", "korean": "이 카트 좀 써도 될까요?", "vietnamese": "Tôi dùng xe đẩy này được không?", "romanization": "i kateu jom sseodo doelkkayo" },
+
+    { "id": "airport_exchange_01", "category": "공항/입국", "situation": "환전 & 유심", "korean": "환전하고 싶어요.", "vietnamese": "Tôi muốn đổi tiền.", "romanization": "hwanjeonhago sipeoyo" },
+    { "id": "airport_exchange_02", "category": "공항/입국", "situation": "환전 & 유심", "korean": "유심카드 어디서 사요?", "vietnamese": "Tôi mua thẻ sim ở đâu ạ?", "romanization": "yusimkadeu eodiseo sayo" },
+    { "id": "airport_exchange_03", "category": "공항/입국", "situation": "환전 & 유심", "korean": "이거 원화로 바꿔 주세요.", "vietnamese": "Đổi cái này sang won giúp tôi.", "romanization": "igeo wonhwaro bakkwo juseyo" },
+    { "id": "airport_exchange_04", "category": "공항/입국", "situation": "환전 & 유심", "korean": "데이터 유심 있어요?", "vietnamese": "Có sim dữ liệu không ạ?", "romanization": "deiteo yusim isseoyo" },
+
+    { "id": "hotel_checkin_01", "category": "호텔", "situation": "체크인", "korean": "체크인하려고요.", "vietnamese": "Tôi muốn check-in.", "romanization": "chekeuinharyeogoyo" },
+    { "id": "hotel_checkin_02", "category": "호텔", "situation": "체크인", "korean": "예약자 이름은 린입니다.", "vietnamese": "Tên người đặt phòng là Linh.", "romanization": "yeyakja ireumeun rinimnida" },
+    { "id": "hotel_checkin_03", "category": "호텔", "situation": "체크인", "korean": "몇 시에 체크아웃해야 해요?", "vietnamese": "Mấy giờ phải trả phòng ạ?", "romanization": "myeot sie chekeuautaeya haeyo" },
+    { "id": "hotel_checkin_04", "category": "호텔", "situation": "체크인", "korean": "조식은 몇 시부터예요?", "vietnamese": "Bữa sáng bắt đầu từ mấy giờ ạ?", "romanization": "josigeun myeot sibuteoyeyo" },
+
+    { "id": "hotel_roomservice_01", "category": "호텔", "situation": "룸서비스 요청", "korean": "수건 좀 더 주세요.", "vietnamese": "Cho tôi thêm khăn tắm.", "romanization": "sugeon jom deo juseyo" },
+    { "id": "hotel_roomservice_02", "category": "호텔", "situation": "룸서비스 요청", "korean": "방 청소 좀 해 주세요.", "vietnamese": "Xin dọn phòng giúp tôi.", "romanization": "bang cheongso jom hae juseyo" },
+    { "id": "hotel_roomservice_03", "category": "호텔", "situation": "룸서비스 요청", "korean": "룸서비스 시키고 싶어요.", "vietnamese": "Tôi muốn gọi room service.", "romanization": "rumseobiseu sikigo sipeoyo" },
+    { "id": "hotel_roomservice_04", "category": "호텔", "situation": "룸서비스 요청", "korean": "와이파이 비밀번호가 뭐예요?", "vietnamese": "Mật khẩu wifi là gì ạ?", "romanization": "waipai bimilbeonhoga mwoyeyo" },
+
+    { "id": "hotel_facility_01", "category": "호텔", "situation": "시설 문의", "korean": "헬스장이 어디 있어요?", "vietnamese": "Phòng gym ở đâu ạ?", "romanization": "helseujangi eodi isseoyo" },
+    { "id": "hotel_facility_02", "category": "호텔", "situation": "시설 문의", "korean": "수영장은 몇 시까지예요?", "vietnamese": "Hồ bơi mở đến mấy giờ ạ?", "romanization": "suyeongjangeun myeot sikkajiyeyo" },
+    { "id": "hotel_facility_03", "category": "호텔", "situation": "시설 문의", "korean": "짐 좀 맡길 수 있어요?", "vietnamese": "Tôi có thể gửi hành lý không ạ?", "romanization": "jim jom matgil su isseoyo" },
+
+    { "id": "hotel_checkout_01", "category": "호텔", "situation": "체크아웃", "korean": "체크아웃할게요.", "vietnamese": "Tôi muốn trả phòng.", "romanization": "chekeuautalgeyo" },
+    { "id": "hotel_checkout_02", "category": "호텔", "situation": "체크아웃", "korean": "짐 좀 옮겨 주실 수 있어요?", "vietnamese": "Anh/chị giúp tôi mang hành lý được không?", "romanization": "jim jom omgyeo jusil su isseoyo" },
+    { "id": "hotel_checkout_03", "category": "호텔", "situation": "체크아웃", "korean": "택시 좀 불러 주세요.", "vietnamese": "Xin gọi taxi giúp tôi.", "romanization": "taeksi jom bulleo juseyo" },
+
+    { "id": "restaurant_order_01", "category": "식당/카페", "situation": "자리 안내 & 주문", "korean": "한 명이에요.", "vietnamese": "Có một người ạ.", "romanization": "han myeongieyo" },
+    { "id": "restaurant_order_02", "category": "식당/카페", "situation": "자리 안내 & 주문", "korean": "메뉴 좀 보여 주세요.", "vietnamese": "Cho tôi xem thực đơn.", "romanization": "menyu jom boyeo juseyo" },
+    { "id": "restaurant_order_03", "category": "식당/카페", "situation": "자리 안내 & 주문", "korean": "이거 하나 주세요.", "vietnamese": "Cho tôi món này.", "romanization": "igeo hana juseyo" },
+    { "id": "restaurant_order_04", "category": "식당/카페", "situation": "자리 안내 & 주문", "korean": "추천 메뉴가 뭐예요?", "vietnamese": "Món nào ngon nhất ạ?", "romanization": "chucheon menyuga mwoyeyo" },
+
+    { "id": "restaurant_request_01", "category": "식당/카페", "situation": "요청사항", "korean": "안 맵게 해 주세요.", "vietnamese": "Xin làm không cay giúp tôi.", "romanization": "an maepge hae juseyo" },
+    { "id": "restaurant_request_02", "category": "식당/카페", "situation": "요청사항", "korean": "저는 고수를 못 먹어요.", "vietnamese": "Tôi không ăn được rau mùi.", "romanization": "jeoneun gosureul mot meogeoyo" },
+    { "id": "restaurant_request_03", "category": "식당/카페", "situation": "요청사항", "korean": "물 좀 더 주세요.", "vietnamese": "Cho tôi thêm nước.", "romanization": "mul jom deo juseyo" },
+    { "id": "restaurant_request_04", "category": "식당/카페", "situation": "요청사항", "korean": "이거 알레르기가 있어요.", "vietnamese": "Tôi bị dị ứng với cái này.", "romanization": "igeo allereugiga isseoyo" },
+
+    { "id": "restaurant_payment_01", "category": "식당/카페", "situation": "계산 & 포장", "korean": "계산해 주세요.", "vietnamese": "Tính tiền giúp tôi.", "romanization": "gyesanhae juseyo" },
+    { "id": "restaurant_payment_02", "category": "식당/카페", "situation": "계산 & 포장", "korean": "카드로 계산할게요.", "vietnamese": "Tôi trả bằng thẻ.", "romanization": "kadeuro gyesanhalgeyo" },
+    { "id": "restaurant_payment_03", "category": "식당/카페", "situation": "계산 & 포장", "korean": "남은 거 포장해 주세요.", "vietnamese": "Gói phần còn lại giúp tôi.", "romanization": "nameun geo pojanghae juseyo" },
+    { "id": "restaurant_payment_04", "category": "식당/카페", "situation": "계산 & 포장", "korean": "영수증 주세요.", "vietnamese": "Cho tôi hóa đơn.", "romanization": "yeongsujeung juseyo" },
+
+    { "id": "transport_subway_01", "category": "대중교통", "situation": "지하철", "korean": "이 역에서 내리면 돼요?", "vietnamese": "Xuống ở ga này được không ạ?", "romanization": "i yeogeseo naerimyeon dwaeyo" },
+    { "id": "transport_subway_02", "category": "대중교통", "situation": "지하철", "korean": "환승은 어디서 해요?", "vietnamese": "Chuyển tuyến ở đâu ạ?", "romanization": "hwanseungeun eodiseo haeyo" },
+    { "id": "transport_subway_03", "category": "대중교통", "situation": "지하철", "korean": "교통카드 어디서 사요?", "vietnamese": "Tôi mua thẻ giao thông ở đâu ạ?", "romanization": "gyotongkadeu eodiseo sayo" },
+
+    { "id": "transport_bus_01", "category": "대중교통", "situation": "버스", "korean": "이 버스 시청 가요?", "vietnamese": "Xe buýt này có đến Tòa thị chính không ạ?", "romanization": "i beoseu sicheong gayo" },
+    { "id": "transport_bus_02", "category": "대중교통", "situation": "버스", "korean": "다음 정류장이 어디예요?", "vietnamese": "Trạm tiếp theo là ở đâu ạ?", "romanization": "daeum jeongnyujangi eodiyeyo" },
+    { "id": "transport_bus_03", "category": "대중교통", "situation": "버스", "korean": "여기서 내려 주세요.", "vietnamese": "Cho tôi xuống ở đây.", "romanization": "yeogiseo naeryeo juseyo" },
+
+    { "id": "transport_taxi_01", "category": "대중교통", "situation": "택시", "korean": "이 주소로 가 주세요.", "vietnamese": "Cho tôi đến địa chỉ này.", "romanization": "i jusoro ga juseyo" },
+    { "id": "transport_taxi_02", "category": "대중교통", "situation": "택시", "korean": "얼마나 걸려요?", "vietnamese": "Mất bao lâu ạ?", "romanization": "eolmana geollyeoyo" },
+    { "id": "transport_taxi_03", "category": "대중교통", "situation": "택시", "korean": "여기서 세워 주세요.", "vietnamese": "Dừng lại ở đây giúp tôi.", "romanization": "yeogiseo sewo juseyo" },
+    { "id": "transport_taxi_04", "category": "대중교통", "situation": "택시", "korean": "카드 결제 되나요?", "vietnamese": "Có thể trả bằng thẻ không ạ?", "romanization": "kadeu gyeolje doenayo" },
+
+    { "id": "transport_direction_01", "category": "대중교통", "situation": "길 묻기", "korean": "여기가 어디예요?", "vietnamese": "Đây là đâu ạ?", "romanization": "yeogiga eodiyeyo" },
+    { "id": "transport_direction_02", "category": "대중교통", "situation": "길 묻기", "korean": "가장 가까운 지하철역이 어디예요?", "vietnamese": "Ga tàu điện ngầm gần nhất ở đâu ạ?", "romanization": "gajang gakkaun jihacheollyeogi eodiyeyo" },
+    { "id": "transport_direction_03", "category": "대중교통", "situation": "길 묻기", "korean": "걸어서 얼마나 걸려요?", "vietnamese": "Đi bộ mất bao lâu ạ?", "romanization": "georeoseo eolmana geollyeoyo" },
+
+    { "id": "attraction_ticket_01", "category": "관광지", "situation": "입장권 구매", "korean": "입장권 한 장 주세요.", "vietnamese": "Cho tôi một vé vào cửa.", "romanization": "ipjanggwon han jang juseyo" },
+    { "id": "attraction_ticket_02", "category": "관광지", "situation": "입장권 구매", "korean": "학생 할인 되나요?", "vietnamese": "Có giảm giá cho sinh viên không ạ?", "romanization": "haksaeng harin doenayo" },
+    { "id": "attraction_ticket_03", "category": "관광지", "situation": "입장권 구매", "korean": "몇 시까지 문 열어요?", "vietnamese": "Mở cửa đến mấy giờ ạ?", "romanization": "myeot sikkaji mun yeoreoyo" },
+
+    { "id": "attraction_photo_01", "category": "관광지", "situation": "사진 촬영 요청", "korean": "사진 좀 찍어 주시겠어요?", "vietnamese": "Anh/chị chụp ảnh giúp tôi được không ạ?", "romanization": "sajin jom jjigeo jusigesseoyo" },
+    { "id": "attraction_photo_02", "category": "관광지", "situation": "사진 촬영 요청", "korean": "여기서 사진 찍어도 돼요?", "vietnamese": "Chụp ảnh ở đây được không ạ?", "romanization": "yeogiseo sajin jjigeodo dwaeyo" },
+    { "id": "attraction_photo_03", "category": "관광지", "situation": "사진 촬영 요청", "korean": "한 장 더 찍어 주세요.", "vietnamese": "Chụp thêm một tấm nữa giúp tôi.", "romanization": "han jang deo jjigeo juseyo" },
+
+    { "id": "attraction_info_01", "category": "관광지", "situation": "관광 안내", "korean": "관광 안내소가 어디예요?", "vietnamese": "Trung tâm hướng dẫn du lịch ở đâu ạ?", "romanization": "gwangwang annaesoga eodiyeyo" },
+    { "id": "attraction_info_02", "category": "관광지", "situation": "관광 안내", "korean": "지도 하나 주시겠어요?", "vietnamese": "Cho tôi xin một bản đồ được không ạ?", "romanization": "jido hana jusigesseoyo" },
+    { "id": "attraction_info_03", "category": "관광지", "situation": "관광 안내", "korean": "여기서 가까운 명소 추천해 주세요.", "vietnamese": "Xin giới thiệu điểm tham quan gần đây.", "romanization": "yeogiseo gakkaun myeongso chucheonhae juseyo" },
+
+    { "id": "shopping_size_01", "category": "쇼핑", "situation": "사이즈/색상", "korean": "다른 사이즈 있어요?", "vietnamese": "Có size khác không ạ?", "romanization": "dareun saijeu isseoyo" },
+    { "id": "shopping_size_02", "category": "쇼핑", "situation": "사이즈/색상", "korean": "이거 입어 봐도 돼요?", "vietnamese": "Tôi mặc thử cái này được không ạ?", "romanization": "igeo ibeo bwado dwaeyo" },
+    { "id": "shopping_size_03", "category": "쇼핑", "situation": "사이즈/색상", "korean": "다른 색상 있어요?", "vietnamese": "Có màu khác không ạ?", "romanization": "dareun saeksang isseoyo" },
+
+    { "id": "shopping_price_01", "category": "쇼핑", "situation": "가격/할인", "korean": "이거 얼마예요?", "vietnamese": "Cái này giá bao nhiêu ạ?", "romanization": "igeo eolmayeyo" },
+    { "id": "shopping_price_02", "category": "쇼핑", "situation": "가격/할인", "korean": "좀 깎아 주세요.", "vietnamese": "Bớt cho tôi một chút được không ạ?", "romanization": "jom kkakka juseyo" },
+    { "id": "shopping_price_03", "category": "쇼핑", "situation": "가격/할인", "korean": "세일하는 거예요?", "vietnamese": "Đang giảm giá phải không ạ?", "romanization": "seilhaneun geoyeyo" },
+
+    { "id": "shopping_taxfree_01", "category": "쇼핑", "situation": "면세", "korean": "면세 되나요?", "vietnamese": "Có được miễn thuế không ạ?", "romanization": "myeonse doenayo" },
+    { "id": "shopping_taxfree_02", "category": "쇼핑", "situation": "면세", "korean": "면세 서류 좀 써 주세요.", "vietnamese": "Xin điền giúp tôi giấy tờ miễn thuế.", "romanization": "myeonse seoryu jom sseo juseyo" },
+    { "id": "shopping_taxfree_03", "category": "쇼핑", "situation": "면세", "korean": "여권 여기 있어요.", "vietnamese": "Hộ chiếu của tôi đây ạ.", "romanization": "yeogwon yeogi isseoyo" },
+
+    { "id": "hospital_symptom_01", "category": "병원/약국", "situation": "증상 설명", "korean": "배가 아파요.", "vietnamese": "Tôi bị đau bụng.", "romanization": "baega apayo" },
+    { "id": "hospital_symptom_02", "category": "병원/약국", "situation": "증상 설명", "korean": "머리가 아파요.", "vietnamese": "Tôi bị đau đầu.", "romanization": "meoriga apayo" },
+    { "id": "hospital_symptom_03", "category": "병원/약국", "situation": "증상 설명", "korean": "열이 나요.", "vietnamese": "Tôi bị sốt.", "romanization": "yeori nayo" },
+    { "id": "hospital_symptom_04", "category": "병원/약국", "situation": "증상 설명", "korean": "어제부터 아팠어요.", "vietnamese": "Tôi bị đau từ hôm qua.", "romanization": "ojebuteo apasseoyo" },
+
+    { "id": "hospital_pharmacy_01", "category": "병원/약국", "situation": "약국", "korean": "감기약 있어요?", "vietnamese": "Có thuốc cảm không ạ?", "romanization": "gamgiyak isseoyo" },
+    { "id": "hospital_pharmacy_02", "category": "병원/약국", "situation": "약국", "korean": "이 약 하루에 몇 번 먹어요?", "vietnamese": "Thuốc này uống mấy lần một ngày ạ?", "romanization": "i yak harue myeot beon meogeoyo" },
+    { "id": "hospital_pharmacy_03", "category": "병원/약국", "situation": "약국", "korean": "소화제 좀 주세요.", "vietnamese": "Cho tôi thuốc tiêu hóa.", "romanization": "sohwaje jom juseyo" },
+
+    { "id": "hospital_emergency_01", "category": "병원/약국", "situation": "응급실", "korean": "병원에 가야 해요.", "vietnamese": "Tôi cần đến bệnh viện.", "romanization": "byeongwone gaya haeyo" },
+    { "id": "hospital_emergency_02", "category": "병원/약국", "situation": "응급실", "korean": "구급차 좀 불러 주세요.", "vietnamese": "Xin gọi xe cấp cứu giúp tôi.", "romanization": "gugeupcha jom bulleo juseyo" },
+    { "id": "hospital_emergency_03", "category": "병원/약국", "situation": "응급실", "korean": "가장 가까운 병원이 어디예요?", "vietnamese": "Bệnh viện gần nhất ở đâu ạ?", "romanization": "gajang gakkaun byeongwoni eodiyeyo" },
+
+    { "id": "emergency_lost_01", "category": "위급상황", "situation": "분실/도난", "korean": "지갑을 잃어버렸어요.", "vietnamese": "Tôi bị mất ví.", "romanization": "jigabeul ireobeoryeosseoyo" },
+    { "id": "emergency_lost_02", "category": "위급상황", "situation": "분실/도난", "korean": "여권을 도둑맞았어요.", "vietnamese": "Tôi bị mất trộm hộ chiếu.", "romanization": "yeogwoneul dodungmajasseoyo" },
+    { "id": "emergency_lost_03", "category": "위급상황", "situation": "분실/도난", "korean": "분실물 센터가 어디예요?", "vietnamese": "Trung tâm đồ thất lạc ở đâu ạ?", "romanization": "bunsilmul senteoga eodiyeyo" },
+
+    { "id": "emergency_way_01", "category": "위급상황", "situation": "길을 잃음", "korean": "길을 잃었어요.", "vietnamese": "Tôi bị lạc đường.", "romanization": "gireul ireosseoyo" },
+    { "id": "emergency_way_02", "category": "위급상황", "situation": "길을 잃음", "korean": "도와주세요.", "vietnamese": "Xin giúp tôi với.", "romanization": "dowajuseyo" },
+    { "id": "emergency_way_03", "category": "위급상황", "situation": "길을 잃음", "korean": "여기가 어디인지 모르겠어요.", "vietnamese": "Tôi không biết đây là đâu.", "romanization": "yeogiga eodiinji moreugesseoyo" },
+
+    { "id": "emergency_report_01", "category": "위급상황", "situation": "긴급신고", "korean": "경찰 좀 불러 주세요.", "vietnamese": "Xin gọi cảnh sát giúp tôi.", "romanization": "gyeongchal jom bulleo juseyo" },
+    { "id": "emergency_report_02", "category": "위급상황", "situation": "긴급신고", "korean": "119에 신고해 주세요.", "vietnamese": "Xin gọi số 119 giúp tôi.", "romanization": "119-e singohae juseyo" },
+    { "id": "emergency_report_03", "category": "위급상황", "situation": "긴급신고", "korean": "한국어를 잘 못해요.", "vietnamese": "Tôi không giỏi tiếng Hàn.", "romanization": "hangugeoreul jal motaeyo" },
+    { "id": "emergency_report_04", "category": "위급상황", "situation": "긴급신고", "korean": "베트남어 하는 사람 있어요?", "vietnamese": "Có ai nói được tiếng Việt không ạ?", "romanization": "beteunameo haneun saram isseoyo" },
+
+    { "id": "greeting_basic_01", "category": "인사/기본표현", "situation": "기본 인사", "korean": "안녕하세요.", "vietnamese": "Xin chào.", "romanization": "annyeonghaseyo" },
+    { "id": "greeting_basic_02", "category": "인사/기본표현", "situation": "기본 인사", "korean": "만나서 반가워요.", "vietnamese": "Rất vui được gặp bạn.", "romanization": "mannaseo bangawoyo" },
+    { "id": "greeting_basic_03", "category": "인사/기본표현", "situation": "기본 인사", "korean": "안녕히 가세요.", "vietnamese": "Tạm biệt (nói với người ở lại).", "romanization": "annyeonghi gaseyo" },
+    { "id": "greeting_basic_04", "category": "인사/기본표현", "situation": "기본 인사", "korean": "또 만나요.", "vietnamese": "Hẹn gặp lại.", "romanization": "tto mannayo" },
+
+    { "id": "greeting_thanks_01", "category": "인사/기본표현", "situation": "감사/사과", "korean": "감사합니다.", "vietnamese": "Cảm ơn.", "romanization": "gamsahamnida" },
+    { "id": "greeting_thanks_02", "category": "인사/기본표현", "situation": "감사/사과", "korean": "죄송합니다.", "vietnamese": "Xin lỗi.", "romanization": "joesonghamnida" },
+    { "id": "greeting_thanks_03", "category": "인사/기본표현", "situation": "감사/사과", "korean": "괜찮아요.", "vietnamese": "Không sao ạ.", "romanization": "gwaenchanayo" },
+    { "id": "greeting_thanks_04", "category": "인사/기본표현", "situation": "감사/사과", "korean": "천만에요.", "vietnamese": "Không có gì ạ.", "romanization": "cheonmaneyo" },
+
+    { "id": "greeting_essential_01", "category": "인사/기본표현", "situation": "필수 표현", "korean": "이거 뭐예요?", "vietnamese": "Cái này là gì ạ?", "romanization": "igeo mwoyeyo" },
+    { "id": "greeting_essential_02", "category": "인사/기본표현", "situation": "필수 표현", "korean": "천천히 말해 주세요.", "vietnamese": "Xin nói chậm hơn giúp tôi.", "romanization": "cheoncheonhi malhae juseyo" },
+    { "id": "greeting_essential_03", "category": "인사/기본표현", "situation": "필수 표현", "korean": "영어 할 줄 아세요?", "vietnamese": "Anh/chị biết nói tiếng Anh không ạ?", "romanization": "yeongeo hal jul aseyo" },
+    { "id": "greeting_essential_04", "category": "인사/기본표현", "situation": "필수 표현", "korean": "네, 아니요.", "vietnamese": "Vâng, không.", "romanization": "ne, aniyo" }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "stories": [
+    {
+      "id": "story_01_airport",
+      "category": "공항/입국",
+      "keyword": "입국심사",
+      "title": "린의 첫 입국심사",
+      "korean": "린은 처음으로 한국에 왔다. 인천공항에 도착해서 입국심사대 앞에 줄을 섰다. 심장이 두근거렸다. 직원이 물었다. \"여행 목적이 무엇입니까?\" 린은 준비한 대로 대답했다. \"관광하러 왔어요.\" 직원은 다시 물었다. \"얼마나 머물 예정이에요?\" 린이 대답했다. \"일주일 동안 머물 거예요.\" 직원은 호텔 예약 확인서를 요청했다. 린은 미리 출력해 온 서류를 보여 주었다. \"호텔 예약 확인서 있어요.\" 직원은 여권에 도장을 찍어 주며 웃었다. \"환영합니다.\" 린은 안도의 한숨을 쉬며 짐을 찾으러 갔다. 첫 관문을 무사히 통과한 것이다.",
+      "vietnamese": "Linh lần đầu tiên đến Hàn Quốc. Cô đến sân bay Incheon và xếp hàng trước quầy nhập cảnh. Tim cô đập rộn ràng. Nhân viên hỏi: \"Mục đích chuyến đi của bạn là gì?\" Linh trả lời như đã chuẩn bị: \"Tôi đến đây để du lịch.\" Nhân viên hỏi tiếp: \"Bạn dự định ở lại bao lâu?\" Linh đáp: \"Tôi sẽ ở đây một tuần.\" Nhân viên yêu cầu xác nhận đặt phòng khách sạn. Linh đưa ra giấy tờ đã in sẵn: \"Tôi có xác nhận đặt phòng khách sạn.\" Nhân viên đóng dấu vào hộ chiếu và mỉm cười: \"Chào mừng bạn.\" Linh thở phào nhẹ nhõm rồi đi lấy hành lý. Cô đã vượt qua cửa ải đầu tiên một cách suôn sẻ."
+    },
+    {
+      "id": "story_02_hotel",
+      "category": "호텔",
+      "keyword": "체크인",
+      "title": "린의 호텔 체크인",
+      "korean": "공항에서 나온 린은 택시를 타고 호텔로 향했다. 프런트에 도착해서 직원에게 말했다. \"체크인하려고요.\" 직원이 이름을 물었다. 린이 대답했다. \"예약자 이름은 린입니다.\" 직원은 방 번호를 알려주고 조식 시간을 안내했다. 린이 궁금한 것을 물었다. \"조식은 몇 시부터예요?\" 직원이 친절하게 답해 주었다. 방에 들어간 린은 와이파이가 필요해서 다시 물었다. \"와이파이 비밀번호가 뭐예요?\" 직원은 종이에 적어 주었다. 짐을 풀고 나니 수건이 부족해 보였다. 린은 프런트에 전화했다. \"수건 좀 더 주세요.\" 잠시 후 직원이 수건을 가져다주었다. 긴 비행 끝의 첫 밤이 편안하게 시작되었다.",
+      "vietnamese": "Sau khi ra khỏi sân bay, Linh bắt taxi đến khách sạn. Đến quầy lễ tân, cô nói với nhân viên: \"Tôi muốn check-in.\" Nhân viên hỏi tên. Linh trả lời: \"Tên người đặt phòng là Linh.\" Nhân viên đưa số phòng và thông báo giờ ăn sáng. Linh tò mò hỏi: \"Bữa sáng bắt đầu từ mấy giờ ạ?\" Nhân viên trả lời rất thân thiện. Vào phòng, Linh cần wifi nên hỏi tiếp: \"Mật khẩu wifi là gì ạ?\" Nhân viên ghi ra giấy cho cô. Sau khi mở hành lý, Linh thấy thiếu khăn tắm nên gọi điện xuống quầy lễ tân: \"Cho tôi thêm khăn tắm.\" Một lúc sau, nhân viên mang khăn đến. Đêm đầu tiên sau chuyến bay dài bắt đầu thật thoải mái."
+    },
+    {
+      "id": "story_03_restaurant",
+      "category": "식당/카페",
+      "keyword": "식당",
+      "title": "린의 첫 한국 식사",
+      "korean": "저녁이 되자 린은 근처 식당으로 갔다. 직원이 몇 명인지 물었다. 린이 대답했다. \"한 명이에요.\" 자리에 앉은 린은 메뉴를 잘 몰라서 부탁했다. \"메뉴 좀 보여 주세요.\" 직원이 추천을 물었을 때 린이 물었다. \"추천 메뉴가 뭐예요?\" 직원은 김치찌개를 추천했다. 매운 음식을 잘 못 먹는 린은 걱정되어 말했다. \"안 맵게 해 주세요.\" 직원은 알겠다고 웃으며 대답했다. 음식이 나오고 린은 물이 필요해서 말했다. \"물 좀 더 주세요.\" 다 먹은 후 계산할 시간이었다. 린이 말했다. \"계산해 주세요.\" 카드로 계산을 마친 린은 만족스러운 첫 한국 식사를 마쳤다.",
+      "vietnamese": "Đến tối, Linh đến một nhà hàng gần đó. Nhân viên hỏi có mấy người. Linh trả lời: \"Có một người ạ.\" Ngồi vào bàn, Linh không rành thực đơn nên nhờ: \"Cho tôi xem thực đơn.\" Khi nhân viên hỏi cô muốn gợi ý gì không, Linh hỏi: \"Món nào ngon nhất ạ?\" Nhân viên gợi ý món canh kim chi. Vì không ăn cay giỏi, Linh lo lắng nói: \"Xin làm không cay giúp tôi.\" Nhân viên cười gật đầu đồng ý. Khi món ăn được mang ra, Linh cần thêm nước nên nói: \"Cho tôi thêm nước.\" Ăn xong, đến lúc thanh toán. Linh nói: \"Tính tiền giúp tôi.\" Sau khi trả bằng thẻ, Linh kết thúc bữa ăn đầu tiên ở Hàn Quốc một cách hài lòng."
+    },
+    {
+      "id": "story_04_transport",
+      "category": "대중교통",
+      "keyword": "지하철",
+      "title": "린의 지하철 모험",
+      "korean": "다음 날 린은 지하철을 타고 명동에 가기로 했다. 역에 도착한 린은 교통카드가 없어서 물었다. \"교통카드 어디서 사요?\" 직원이 편의점을 알려주었다. 카드를 산 린은 환승이 걱정되어 물었다. \"환승은 어디서 해요?\" 지나가던 사람이 친절히 알려주었다. 지하철을 타고 가다가 린은 내릴 역이 헷갈려서 옆 사람에게 물었다. \"이 역에서 내리면 돼요?\" 다행히 맞는 역이었다. 명동에 도착한 린은 다시 호텔로 돌아갈 때 택시를 탔다. 기사에게 말했다. \"이 주소로 가 주세요.\" 얼마나 걸리는지 궁금해 린이 물었다. \"얼마나 걸려요?\" 기사는 이십 분 정도라고 답했다. 호텔 앞에서 린이 말했다. \"여기서 세워 주세요.\" 하루 종일 대중교통을 이용한 린은 조금씩 자신감이 생겼다.",
+      "vietnamese": "Hôm sau, Linh quyết định đi tàu điện ngầm đến Myeongdong. Đến ga, vì không có thẻ giao thông nên cô hỏi: \"Tôi mua thẻ giao thông ở đâu ạ?\" Nhân viên chỉ cô đến cửa hàng tiện lợi. Sau khi mua thẻ, Linh lo lắng về việc chuyển tuyến nên hỏi: \"Chuyển tuyến ở đâu ạ?\" Một người đi ngang qua tận tình chỉ dẫn. Trên tàu, Linh không chắc ga nào để xuống nên hỏi người bên cạnh: \"Xuống ở ga này được không ạ?\" May mắn đó đúng là ga cần xuống. Đến Myeongdong, khi quay lại khách sạn, Linh bắt taxi. Cô nói với tài xế: \"Cho tôi đến địa chỉ này.\" Tò mò về thời gian, Linh hỏi: \"Mất bao lâu ạ?\" Tài xế trả lời khoảng hai mươi phút. Trước khách sạn, Linh nói: \"Dừng lại ở đây giúp tôi.\" Sau một ngày dùng phương tiện công cộng, Linh dần cảm thấy tự tin hơn."
+    },
+    {
+      "id": "story_05_attraction",
+      "category": "관광지",
+      "keyword": "경복궁",
+      "title": "린의 경복궁 나들이",
+      "korean": "린은 경복궁을 구경하러 갔다. 매표소에서 직원에게 말했다. \"입장권 한 장 주세요.\" 학생증이 있던 린은 혹시나 해서 물었다. \"학생 할인 되나요?\" 직원은 확인 후 할인해 주었다. 궁궐 안을 걷던 린은 예쁜 풍경 앞에서 지나가던 사람에게 부탁했다. \"사진 좀 찍어 주시겠어요?\" 그 사람은 흔쾌히 찍어 주었다. 사진이 마음에 든 린은 한 번 더 부탁했다. \"한 장 더 찍어 주세요.\" 궁궐을 나오기 전, 린은 다른 명소도 궁금해서 안내소에 들렀다. \"여기서 가까운 명소 추천해 주세요.\" 직원은 지도를 펼치며 몇 곳을 알려주었다. 지도를 받은 린이 말했다. \"지도 하나 주시겠어요?\" 지도를 손에 쥔 린은 다음 목적지로 발걸음을 옮겼다.",
+      "vietnamese": "Linh đi tham quan Cung điện Gyeongbokgung. Tại quầy vé, cô nói với nhân viên: \"Cho tôi một vé vào cửa.\" Vì có thẻ sinh viên, Linh thử hỏi: \"Có giảm giá cho sinh viên không ạ?\" Nhân viên kiểm tra rồi giảm giá cho cô. Khi đi dạo trong cung điện, trước một khung cảnh đẹp, Linh nhờ người đi ngang qua: \"Anh/chị chụp ảnh giúp tôi được không ạ?\" Người đó vui vẻ chụp giúp. Thích tấm ảnh, Linh nhờ thêm lần nữa: \"Chụp thêm một tấm nữa giúp tôi.\" Trước khi rời cung điện, Linh cũng tò mò về các điểm tham quan khác nên ghé trung tâm hướng dẫn: \"Xin giới thiệu điểm tham quan gần đây.\" Nhân viên mở bản đồ và chỉ vài nơi. Nhận bản đồ, Linh nói: \"Cho tôi xin một bản đồ được không ạ.\" Cầm bản đồ trong tay, Linh bước tiếp đến điểm đến tiếp theo."
+    },
+    {
+      "id": "story_06_shopping",
+      "category": "쇼핑",
+      "keyword": "쇼핑",
+      "title": "린의 명동 쇼핑",
+      "korean": "경복궁 구경을 마친 린은 명동으로 쇼핑을 갔다. 마음에 드는 옷을 발견한 린이 직원에게 물었다. \"이거 입어 봐도 돼요?\" 직원이 흔쾌히 허락했다. 사이즈가 맞지 않아 린이 다시 물었다. \"다른 사이즈 있어요?\" 직원이 작은 사이즈를 가져다주었다. 색깔도 궁금해서 린이 물었다. \"다른 색상 있어요?\" 마음에 드는 옷을 고른 린은 가격이 궁금했다. \"이거 얼마예요?\" 직원이 가격을 알려주자 린이 웃으며 말했다. \"좀 깎아 주세요.\" 직원은 조금 할인해 주었다. 계산할 때 린은 면세가 궁금해서 물었다. \"면세 되나요?\" 직원이 여권을 요청하자 린이 대답했다. \"여권 여기 있어요.\" 쇼핑백을 든 린은 뿌듯한 마음으로 호텔로 돌아갔다.",
+      "vietnamese": "Sau khi tham quan Gyeongbokgung, Linh đi mua sắm ở Myeongdong. Thấy một chiếc áo ưng ý, Linh hỏi nhân viên: \"Tôi mặc thử cái này được không ạ?\" Nhân viên vui vẻ đồng ý. Vì size không vừa, Linh hỏi tiếp: \"Có size khác không ạ?\" Nhân viên mang ra size nhỏ hơn. Linh cũng tò mò về màu sắc nên hỏi: \"Có màu khác không ạ?\" Chọn được chiếc áo ưng ý, Linh tò mò về giá: \"Cái này giá bao nhiêu ạ?\" Khi nhân viên báo giá, Linh cười nói: \"Bớt cho tôi một chút được không ạ.\" Nhân viên giảm giá một chút. Lúc thanh toán, Linh tò mò về miễn thuế nên hỏi: \"Có được miễn thuế không ạ?\" Nhân viên yêu cầu hộ chiếu, Linh đáp: \"Hộ chiếu của tôi đây ạ.\" Cầm túi mua sắm, Linh trở về khách sạn với tâm trạng hài lòng."
+    },
+    {
+      "id": "story_07_hospital",
+      "category": "병원/약국",
+      "keyword": "감기",
+      "title": "린이 감기에 걸렸어요",
+      "korean": "여행 나흘째, 린은 몸이 좋지 않았다. 열이 나고 머리가 아팠다. \"머리가 아파요.\" 린은 근처 약국을 찾아갔다. 약사에게 말했다. \"감기약 있어요?\" 약사가 증상을 물었다. 린이 대답했다. \"열이 나요. 어제부터 아팠어요.\" 약사는 약을 골라 주며 복용법을 설명했다. 린이 다시 확인했다. \"이 약 하루에 몇 번 먹어요?\" 약사가 친절히 알려주었다. 며칠이 지나도 나아지지 않자 린은 병원에 가기로 했다. \"병원에 가야 해요.\" 가장 가까운 병원을 찾던 린이 지나가는 사람에게 물었다. \"가장 가까운 병원이 어디예요?\" 다행히 병원은 멀지 않았고, 진료를 받은 린은 곧 회복되었다.",
+      "vietnamese": "Ngày thứ tư của chuyến đi, Linh cảm thấy không khỏe. Cô bị sốt và đau đầu. \"Tôi bị đau đầu.\" Linh đến một hiệu thuốc gần đó. Cô nói với dược sĩ: \"Có thuốc cảm không ạ?\" Dược sĩ hỏi triệu chứng. Linh trả lời: \"Tôi bị sốt. Tôi bị đau từ hôm qua.\" Dược sĩ chọn thuốc và giải thích cách dùng. Linh xác nhận lại: \"Thuốc này uống mấy lần một ngày ạ?\" Dược sĩ tận tình giải thích. Vài ngày sau vẫn không khỏe hơn, Linh quyết định đến bệnh viện. \"Tôi cần đến bệnh viện.\" Đang tìm bệnh viện gần nhất, Linh hỏi người đi đường: \"Bệnh viện gần nhất ở đâu ạ?\" May mắn bệnh viện không xa, sau khi khám, Linh nhanh chóng hồi phục."
+    },
+    {
+      "id": "story_08_emergency",
+      "category": "위급상황",
+      "keyword": "분실",
+      "title": "린이 지갑을 잃어버렸어요",
+      "korean": "시장을 구경하던 린은 갑자기 가방을 뒤졌다. 지갑이 없었다. \"지갑을 잃어버렸어요.\" 놀란 린은 근처 상인에게 도움을 요청했다. \"도와주세요.\" 상인은 분실물 센터를 알려주었다. \"분실물 센터가 어디예요?\" 린이 물으며 그곳으로 향했다. 분실물 센터에서도 지갑을 찾지 못하자 린은 걱정되어 물었다. \"경찰 좀 불러 주세요.\" 경찰관이 도착해서 상황을 물었다. 린은 한국어가 서툴러 걱정하며 말했다. \"한국어를 잘 못해요.\" 경찰관은 통역 서비스를 연결해 주었다. \"베트남어 하는 사람 있어요?\" 다행히 통역 도움으로 신고를 마칠 수 있었다. 다음 날, 분실물 센터에서 지갑을 찾았다는 연락을 받은 린은 크게 안도했다.",
+      "vietnamese": "Đang xem chợ, Linh đột nhiên lục túi. Ví của cô không thấy đâu. \"Tôi bị mất ví.\" Hoảng hốt, Linh nhờ người bán hàng gần đó giúp đỡ: \"Xin giúp tôi với.\" Người bán hàng chỉ cô đến trung tâm đồ thất lạc: \"Trung tâm đồ thất lạc ở đâu ạ?\" Linh hỏi rồi đi đến đó. Không tìm thấy ví ở trung tâm đồ thất lạc, Linh lo lắng nói: \"Xin gọi cảnh sát giúp tôi.\" Cảnh sát đến và hỏi tình huống. Lo lắng vì tiếng Hàn chưa tốt, Linh nói: \"Tôi không giỏi tiếng Hàn.\" Cảnh sát kết nối dịch vụ phiên dịch: \"Có ai nói được tiếng Việt không ạ?\" May mắn nhờ phiên dịch, việc trình báo đã hoàn tất. Hôm sau, nhận được tin từ trung tâm đồ thất lạc báo đã tìm thấy ví, Linh vô cùng nhẹ nhõm."
+    },
+    {
+      "id": "story_09_greeting",
+      "category": "인사/기본표현",
+      "keyword": "인사",
+      "title": "린의 마지막 인사",
+      "korean": "여행의 마지막 날, 린은 며칠 동안 만난 사람들에게 인사를 전했다. 호텔 직원에게 웃으며 말했다. \"감사합니다.\" 직원도 밝게 답했다. \"천만에요.\" 실수로 부딪힌 사람에게는 바로 사과했다. \"죄송합니다.\" 상대방도 웃으며 말했다. \"괜찮아요.\" 공항으로 가는 택시 안에서 기사와 짧은 대화를 나누었다. 기사가 린에게 물었다. \"이거 뭐예요?\" 린이 여행 사진을 보여주며 설명했다. 헤어질 시간, 린은 마지막으로 인사했다. \"안녕히 가세요. 또 만나요.\" 짧지만 따뜻했던 한국에서의 시간이 그렇게 마무리되었다.",
+      "vietnamese": "Ngày cuối cùng của chuyến đi, Linh gửi lời chào đến những người đã gặp trong mấy ngày qua. Cô cười nói với nhân viên khách sạn: \"Cảm ơn.\" Nhân viên cũng đáp lại vui vẻ: \"Không có gì ạ.\" Với người cô vô tình va phải, Linh xin lỗi ngay: \"Xin lỗi.\" Người đó cũng cười nói: \"Không sao ạ.\" Trên taxi ra sân bay, Linh có cuộc trò chuyện ngắn với tài xế. Tài xế hỏi Linh: \"Cái này là gì ạ?\" Linh cho xem ảnh du lịch và giải thích. Đến giờ chia tay, Linh chào lần cuối: \"Tạm biệt. Hẹn gặp lại.\" Khoảng thời gian ngắn nhưng ấm áp ở Hàn Quốc đã kết thúc như vậy."
+    }
+  ]
+}
