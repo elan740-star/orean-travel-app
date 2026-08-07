@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { useParams, useLocation, Link } from 'react-router-dom'
-import { ChevronLeft, Volume2, Check, Languages } from 'lucide-react'
+import { ChevronLeft, Volume2, Square, Check, Languages } from 'lucide-react'
 import { STORIES } from '../data'
 import type { Story } from '../types'
-import { speakKorean } from '../lib/tts'
+import { toggleSpeakKorean, useSpeakingId } from '../lib/tts'
 import { useProgress } from '../state/ProgressContext'
 
 export default function StoryDetailPage() {
@@ -11,6 +11,7 @@ export default function StoryDetailPage() {
   const location = useLocation()
   const { progress, readStory } = useProgress()
   const [showTranslation, setShowTranslation] = useState(false)
+  const speakingId = useSpeakingId()
 
   const stateStory = (location.state as { story?: Story } | null)?.story
   const story = stateStory ?? STORIES.find((s) => s.id === id)
@@ -27,6 +28,7 @@ export default function StoryDetailPage() {
   }
 
   const done = progress.readStoryIds.includes(story.id)
+  const speaking = speakingId === story.id
 
   return (
     <div className="flex flex-col gap-4">
@@ -55,11 +57,17 @@ export default function StoryDetailPage() {
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <button
             type="button"
-            onClick={() => speakKorean(story.korean, 0.95)}
-            className="flex h-11 items-center gap-1.5 rounded-full bg-[var(--color-chip)] px-4 text-[14px] font-medium text-ink active:scale-95"
+            onClick={() => toggleSpeakKorean(story.id, story.korean, 0.95)}
+            className={`flex h-11 items-center gap-1.5 rounded-full px-4 text-[14px] font-medium active:scale-95 ${
+              speaking ? 'bg-primary text-white' : 'bg-[var(--color-chip)] text-ink'
+            }`}
           >
-            <Volume2 size={17} strokeWidth={1.8} />
-            Nghe toàn bộ
+            {speaking ? (
+              <Square size={15} strokeWidth={1.8} fill="currentColor" />
+            ) : (
+              <Volume2 size={17} strokeWidth={1.8} />
+            )}
+            {speaking ? 'Dừng đọc' : 'Nghe toàn bộ'}
           </button>
           <button
             type="button"

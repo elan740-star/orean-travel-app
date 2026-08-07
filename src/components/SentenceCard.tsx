@@ -1,6 +1,6 @@
-import { Volume2, Check } from 'lucide-react'
+import { Volume2, Square, Check } from 'lucide-react'
 import type { Sentence } from '../types'
-import { speakKorean } from '../lib/tts'
+import { toggleSpeakKorean, useSpeakingId } from '../lib/tts'
 import { useProgress } from '../state/ProgressContext'
 
 interface SentenceCardProps {
@@ -10,6 +10,7 @@ interface SentenceCardProps {
 export default function SentenceCard({ sentence }: SentenceCardProps) {
   const { progress, practiceSentence } = useProgress()
   const done = progress.practicedSentenceIds.includes(sentence.id)
+  const speaking = useSpeakingId() === sentence.id
 
   return (
     <div className="rounded-[18px] border border-[var(--color-hairline)] bg-white p-4">
@@ -25,11 +26,17 @@ export default function SentenceCard({ sentence }: SentenceCardProps) {
       <div className="mt-3.5 flex items-center gap-2">
         <button
           type="button"
-          onClick={() => speakKorean(sentence.korean)}
-          aria-label="Phát âm"
-          className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--color-chip)] text-ink active:scale-95"
+          onClick={() => toggleSpeakKorean(sentence.id, sentence.korean)}
+          aria-label={speaking ? 'Dừng phát âm' : 'Phát âm'}
+          className={`flex h-11 w-11 items-center justify-center rounded-full active:scale-95 ${
+            speaking ? 'bg-primary text-white' : 'bg-[var(--color-chip)] text-ink'
+          }`}
         >
-          <Volume2 size={19} strokeWidth={1.8} />
+          {speaking ? (
+            <Square size={16} strokeWidth={1.8} fill="currentColor" />
+          ) : (
+            <Volume2 size={19} strokeWidth={1.8} />
+          )}
         </button>
         <button
           type="button"

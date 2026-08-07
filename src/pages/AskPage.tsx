@@ -1,14 +1,15 @@
 import { useState, type FormEvent } from 'react'
-import { Send, Volume2, Loader2, MessageCircleQuestion } from 'lucide-react'
+import { Send, Volume2, Square, Loader2, MessageCircleQuestion } from 'lucide-react'
 import type { QaEntry } from '../types'
 import { askQuestion } from '../lib/ai'
-import { speakKorean } from '../lib/tts'
+import { toggleSpeakKorean, useSpeakingId } from '../lib/tts'
 
 export default function AskPage() {
   const [input, setInput] = useState('')
   const [history, setHistory] = useState<QaEntry[]>([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const speakingId = useSpeakingId()
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
@@ -61,29 +62,38 @@ export default function AskPage() {
       )}
 
       <div className="flex flex-col gap-3">
-        {history.map((entry, i) => (
-          <div
-            key={`${entry.question}-${i}`}
-            className="rounded-[18px] border border-[var(--color-hairline)] bg-white p-4"
-          >
-            <p className="text-[12px] font-semibold text-primary">{entry.question}</p>
-            <p className="mt-1.5 text-[18px] font-semibold tracking-[-0.01em] text-ink">
-              {entry.korean}
-            </p>
-            {entry.romanization && (
-              <p className="mt-0.5 text-[13px] text-ink-soft">{entry.romanization}</p>
-            )}
-            <p className="mt-1.5 text-[14px] text-ink">{entry.vietnamese}</p>
-            <button
-              type="button"
-              onClick={() => speakKorean(entry.korean)}
-              aria-label="Phát âm"
-              className="mt-3 flex h-10 w-10 items-center justify-center rounded-full bg-[var(--color-chip)] text-ink active:scale-95"
+        {history.map((entry, i) => {
+          const speaking = speakingId === entry.createdAt
+          return (
+            <div
+              key={`${entry.createdAt}-${i}`}
+              className="rounded-[18px] border border-[var(--color-hairline)] bg-white p-4"
             >
-              <Volume2 size={17} strokeWidth={1.8} />
-            </button>
-          </div>
-        ))}
+              <p className="text-[12px] font-semibold text-primary">{entry.question}</p>
+              <p className="mt-1.5 text-[18px] font-semibold tracking-[-0.01em] text-ink">
+                {entry.korean}
+              </p>
+              {entry.romanization && (
+                <p className="mt-0.5 text-[13px] text-ink-soft">{entry.romanization}</p>
+              )}
+              <p className="mt-1.5 text-[14px] text-ink">{entry.vietnamese}</p>
+              <button
+                type="button"
+                onClick={() => toggleSpeakKorean(entry.createdAt, entry.korean)}
+                aria-label={speaking ? 'Dừng phát âm' : 'Phát âm'}
+                className={`mt-3 flex h-10 w-10 items-center justify-center rounded-full active:scale-95 ${
+                  speaking ? 'bg-primary text-white' : 'bg-[var(--color-chip)] text-ink'
+                }`}
+              >
+                {speaking ? (
+                  <Square size={14} strokeWidth={1.8} fill="currentColor" />
+                ) : (
+                  <Volume2 size={17} strokeWidth={1.8} />
+                )}
+              </button>
+            </div>
+          )
+        })}
       </div>
     </div>
   )
